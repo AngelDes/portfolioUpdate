@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="site.css?v=20261111d">
+<link rel="stylesheet" href="site.css?v=20261111e">
 </head>
 <body>
 
@@ -95,7 +95,7 @@
           <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="1,1" data-seed="8"></div></div>
           <span class="step-num">2</span>
           <h3>2024 to 2025: Choosing who is in charge</h3>
-          <p>Admins could now pick Active Directory, JumpCloud, or both as the authority for their users. We moved to the Stratus design system to handle the complexity on both the server side and the platform side. Real-time sync and the number of setup steps were the weak points.</p>
+          <p>Admins could now pick Active Directory, JumpCloud, or both as the authority for their users. We moved to the Stratus design system to handle the complexity on both the server side and the platform side. Real-time sync and the number of setup steps were the weak points. It also opened the integration to larger organisations with strict password and change-management rules, where Active Directory has to stay the password authority, and users no longer had to change their password to start using JumpCloud. The page gained a status block at the top, more configurability, and automatic user updates when the configuration changes.</p>
         </li>
         <li class="step">
           <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="2,1" data-seed="13"></div></div>
@@ -279,6 +279,7 @@
       <div class="body-text">
         <p>The work is still going. Admins can create the connection without installing on their domain controllers, and can choose the authority for their users. The cloud setup and attribute mapping on Circuit are the current chapter, and AI-assisted setup is next.</p>
         <p>Customers set the integration up once and then monitor it, so the measure that matters is how easy and how large that setup is, not how many integrations they add. Setup is shorter, and the longest steps were the ones cut most. Customer calls and support tickets about setup dropped significantly. Some customers now run hundreds of domains across many servers and thousands of users, and rough testing reached around 100,000 users.</p>
+        <p>Usage of the admin page, over a recent 30-day window: about 1,600 accounts opened it, roughly one in eight of all accounts. That counts page use, not value delivered, so I read it as proof the feature reaches real admins, not as a success rate.</p>
       </div>
       <div class="metrics">
         <div class="metric">
@@ -292,6 +293,14 @@
         <div class="metric">
           <span class="metric-value">100,000 users</span>
           <span class="metric-label">reached in rough testing</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">About 1,600 accounts</span>
+          <span class="metric-label">opened the admin page in a recent 30 days</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">About 13%</span>
+          <span class="metric-label">of all accounts, in that same window</span>
         </div>
       </div>
     </div>
@@ -335,8 +344,8 @@
   <div class="wrap">© 2026 Angel Arreguín</div>
 </footer>
 
-<script src="art.js?v=20261111d" defer></script>
-<script src="proto.js?v=20261111d" defer></script>
-<script src="cursor.js?v=20261111d" defer></script>
+<script src="art.js?v=20261111e" defer></script>
+<script src="proto.js?v=20261111e" defer></script>
+<script src="cursor.js?v=20261111e" defer></script>
 </body>
 </html>
