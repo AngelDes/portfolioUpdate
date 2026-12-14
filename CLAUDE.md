@@ -37,7 +37,7 @@ Goal: a portfolio that sells. Minimal, modern, with personality. Written for hir
 ## Design system (in `site.css`)
 
 v3 redesign (2026-11): fonts Bricolage Grotesque (say it), Instrument Serif italic (stress ONE phrase per heading, class `.accent`/`.shine`), IBM Plex Mono (tags, status, meta). FONTS_LINK: https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=swap
-Tokens: `--chalk #F8F5EE` (warm paper), `--chalk-deep #EFEBE1`, `--ink #14151C`, `--cobalt #2447D6`, `--marigold #F2B01E`, `--slate #5A5C6B`, `--mid #252B4A` (mid-dark band, `.band-mid`), `--plum #14151C` (contact band), `--line rgba(18,20,31,.16)`.
+Tokens (Palette C, 2026-12): `--chalk #FFFDF8` (bright paper), `--chalk-deep #F5F2EA`, `--ink #14151C`, `--mint #4DFFB0` (fills with ink text, or text on dark bands; never text or thin lines on paper), `--signal #FF4A1C` (dots and fills only), `--signal-lt #FF6A3D` (accent text on dark), `--cobalt #C8300A` (legacy name, now the deep signal for small accents on paper, about 5:1), `--marigold` is an alias of mint, `--mid #14151C` (work band), `--slate #5A5C6B`, `--line rgba(18,20,31,.16)`. Contact band is mint with ink text; footer is ink. The italic stress phrase is ink on a mint marker.
 The "Redesign v3" block at the end of site.css overrides older rules; fold them together when cleaning up. Section tags: `<span class="tag">S.01 · Now</span>`. Status chip: `<p class="status status--live">In progress</p>`. Hero orbit is `orbit.js` + SVG in index.html. No dark mode yet.
 Known gaps: new fonts could not be rendered in the build sandbox (fallbacks used), so verify real line breaks after pushing.
 

@@ -898,3 +898,48 @@ a.work-row:hover .acc-st, a.work-row:focus-visible .acc-st { color: var(--marigo
 .proto-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; letter-spacing: -.02em; color: var(--ink); }
 .proto-note a { color: var(--cobalt); text-underline-offset: .2em; }
 .log .h { font-variant-numeric: tabular-nums; }
+
+/* ==========================================================================
+   Palette C (2026-12): brighter paper, mint fills, signal orange accents.
+   Overrides the tokens above. Rules of use:
+   - Mint (#4DFFB0) is a fill with ink text on top, or text on a dark band. Never text or thin lines on paper.
+   - --cobalt is kept as a token name but is now the deep signal (#C8300A, 5:1 on paper) for small accents.
+   - --signal (#FF4A1C) is for dots and fills only. --signal-lt (#FF6A3D) is for accent text on dark.
+   ========================================================================== */
+:root {
+  --chalk: #FFFDF8;
+  --chalk-deep: #F5F2EA;
+  --mint: #4DFFB0;
+  --signal: #FF4A1C;
+  --signal-lt: #FF6A3D;
+  --cobalt: #C8300A;
+  --marigold: #4DFFB0;
+  --mid: #14151C;
+  --mid-slate: #B6B6C2;
+}
+/* stress phrase: ink serif italic on a mint marker */
+.accent { color: var(--ink); background: var(--mint); padding: 0 .12em; border-radius: .1em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.band-mid .accent { background: none; padding: 0; color: var(--signal-lt); }
+/* buttons */
+.btn-primary { background: var(--mint); border-color: var(--mint); color: var(--ink); }
+.btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--mint); }
+.btn-secondary:hover { background: var(--ink); color: var(--chalk); }
+.link { border-bottom-color: var(--ink); }
+.link:hover { background: var(--mint); color: var(--ink); }
+/* hero art + cursor */
+.orbit .dot.hit, .orbit .sat2 { fill: var(--signal); }
+.cursor-dot { background: var(--signal); }
+/* work band accents */
+a.work-row:hover .acc-st, a.work-row:focus-visible .acc-st { color: var(--signal-lt); }
+/* contact band: mint block, ink text */
+.contact.band-dark { background: var(--mint); color: var(--ink); }
+.contact.band-dark :focus-visible { outline-color: var(--ink); }
+.contact .contact-sub, .contact .contact-loc { color: rgba(20, 21, 28, .82); }
+.contact .shine { color: var(--ink); }
+.contact .btn-contact { background: var(--ink); color: var(--mint); }
+.contact .btn-contact:hover { background: #fff; color: var(--ink); }
+.contact .footer-columns { border-top-color: rgba(20, 21, 28, .28); }
+.contact .footer-col h4 { color: var(--ink); }
+.contact .footer-col a, .contact .footer-col li { color: var(--ink); }
+.contact .footer-col a:hover { text-decoration-color: var(--ink); }
+.site-header { background: rgba(255, 253, 248, .88); }
