@@ -1,16 +1,16 @@
-/* "Last shipped" log and "View tokens" panel. Mounts into <div id="build"> in the contact band.
-   Commits come live from the public GitHub API (first line of each message), with a static fallback.
+/* "Last shipped" list and "View tokens" panel. Mounts into <div id="build"> in the contact band.
+   The list is hand-written on purpose: only public-safe lines, nothing pulled from the git history.
    Token values are read from the page's own CSS, so they can never drift from the real system. */
 (function () {
   var mount = document.getElementById('build');
   if (!mount) return;
-  var REPO = 'AngelDes/portfolioUpdate';
-  var FALLBACK = [
-    ['1a2a681', 'Hero subline from resume summary; Banorte marked freelance'],
-    ['e030e2b', 'Match site to resume: 12+ years, JumpCloud from 2022'],
-    ['3d8eb08', 'Hero: Enterprise design thinking that ships code'],
-    ['42f6769', 'Case studies: Problem / What I did / Result strip'],
-    ['53ba2b7', 'UI v3: warm paper, Bricolage, Instrument Serif, Plex Mono']
+  var ROWS = [
+    ['2026-12-14', 'Selected work: "Two problems, solved in production"'],
+    ['2026-12-12', 'Hero: "Enterprise design thinking that ships code"'],
+    ['2026-12-12', 'Work rows show access status on hover; new 403 page'],
+    ['2026-11-12', 'JumpCloud: admin page usage and rollout impact'],
+    ['2026-11-11', 'Case studies open with Problem / What I did / Result'],
+    ['2026-11-11', 'New type system and warm paper theme']
   ];
   var TOKENS = ['--chalk', '--chalk-deep', '--ink', '--cobalt', '--marigold', '--slate', '--mid'];
 
@@ -31,23 +31,7 @@
       log.appendChild(li);
     });
   }
-  render(FALLBACK);
-
-  try {
-    var cached = JSON.parse(sessionStorage.getItem('build-log') || 'null');
-    if (cached && cached.length) render(cached);
-  } catch (e) {}
-  if (window.fetch) {
-    fetch('https://api.github.com/repos/' + REPO + '/commits?per_page=5', { headers: { Accept: 'application/vnd.github+json' } })
-      .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
-      .then(function (list) {
-        var rows = list.map(function (c) { return [c.sha.slice(0, 7), String(c.commit.message).split('\n')[0]]; });
-        if (!rows.length) return;
-        render(rows);
-        try { sessionStorage.setItem('build-log', JSON.stringify(rows)); } catch (e) {}
-      })
-      .catch(function () {});
-  }
+  render(ROWS);
 
   var btn = mount.querySelector('.tok-btn'), toks = mount.querySelector('.toks');
   btn.addEventListener('click', function () {

@@ -883,3 +883,18 @@ a.work-row:hover .acc-st, a.work-row:focus-visible .acc-st { color: var(--marigo
 .e403-code { font-family: var(--font-display); font-weight: 800; letter-spacing: -.05em; font-size: clamp(5rem, 16vw, 10rem); line-height: .85; color: var(--ink); }
 .e403 .page-title, .e403 .page-lede { margin: 0; }
 .site-footer { padding-top: 2rem; }
+/* Locked prototype card */
+.proto-cover { background:
+  linear-gradient(var(--chalk-deep), var(--chalk-deep)) padding-box; }
+.proto-stage::before { content: ""; position: absolute; inset: 8% 10%; border-radius: .75rem; opacity: .55; filter: blur(2px);
+  background:
+    linear-gradient(var(--line), var(--line)) 6% 12% / 38% .75rem no-repeat,
+    linear-gradient(var(--line), var(--line)) 6% 26% / 70% 2.5rem no-repeat,
+    linear-gradient(var(--line), var(--line)) 6% 46% / 70% 2.5rem no-repeat,
+    linear-gradient(var(--line), var(--line)) 6% 66% / 70% 2.5rem no-repeat,
+    var(--chalk); border: 1px solid var(--line); }
+.proto-cover { background: color-mix(in srgb, var(--chalk-deep) 82%, transparent); backdrop-filter: blur(3px); }
+.proto-lock { color: var(--cobalt); }
+.proto-title { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; letter-spacing: -.02em; color: var(--ink); }
+.proto-note a { color: var(--cobalt); text-underline-offset: .2em; }
+.log .h { font-variant-numeric: tabular-nums; }
