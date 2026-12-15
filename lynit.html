@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="site.css?v=20261214b">
+<link rel="stylesheet" href="site.css?v=20261214c">
 </head>
 <body>
 
@@ -103,6 +103,9 @@
       <h2 class="cs-title">Design principles &amp; design system</h2>
       <div class="cs-content">
         <p>There was no existing system to inherit — I built it from zero, which is either a gift or a burden depending on the week. I pushed for the investment in an atomic system even when the timeline argued against it, and had to make the case for why slowing down now would speed us up later.</p>
+        <details class="fold">
+          <summary><span>Principles and how the system grew</span><span class="fold-t">1 min read</span></summary>
+          <div class="fold-body">
         <h3 class="cs-sub">Principles</h3>
         <ul>
 <li><strong>Clarity Over Complexity</strong> — clear mental models over feature abundance</li>
@@ -113,6 +116,8 @@
 </ul>
         <p>These principles ended up doing more work than I expected — not just guiding design decisions, but settling debates and giving new team members something solid to stand on from day one.</p>
         <p>The system was atomic: it grew from isolated elements to more than 50 components across atoms, molecules and pages, with variants for text, colour and spacing (what we'd now call tokens). By v1.0 it covered fully componentized pages and responsive views for about 90% of the platform, which cut design debt and shortened the time to create and explore views.</p>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -149,6 +154,18 @@
 <div class="stat"><span class="stat-num">~10x</span><span class="stat-label">Faster task completion (minutes to seconds)</span></div>
 <div class="stat"><span class="stat-num">17-20%</span><span class="stat-label">Retention, up from about 1% (the value fluctuated, so this is a range)</span></div>
 </div>
+        <div class="charts">
+        <figure class="chart-card cc">
+          <h4>Retention</h4>
+          <svg viewBox="0 0 300 150" role="img" aria-label="Retention rose from about 1 percent to 17 to 20 percent"><line class="axis" x1="20" y1="120" x2="290" y2="120"/><rect class="ink" x="60" y="116" width="70" height="4"/><rect class="mintf" x="170" y="35" width="70" height="85"/><rect class="sigf" x="170" y="35" width="70" height="10"/><text class="big" x="95" y="106" text-anchor="middle">~1%</text><text class="big" x="205" y="27" text-anchor="middle">17&#8211;20%</text><text x="95" y="138" text-anchor="middle">before</text><text x="205" y="138" text-anchor="middle">after</text></svg>
+          <figcaption>The value fluctuated, so the after figure is a range.</figcaption>
+        </figure>
+        <figure class="chart-card cc">
+          <h4>Time to first value</h4>
+          <svg viewBox="0 0 300 150" role="img" aria-label="Time to first value dropped from 20 to 30 minutes to under 2 minutes"><rect class="ink" x="20" y="30" width="250" height="26"/><rect class="mintf" x="20" y="86" width="20" height="26"/><text class="on-ink" x="262" y="48" text-anchor="end">20&#8211;30 min</text><text class="big" x="50" y="106" style="font-size:20px">&lt;2 min</text><text x="20" y="22">before</text><text x="20" y="78">after</text></svg>
+          <figcaption>After onboarding was redesigned. Bars to scale.</figcaption>
+        </figure>
+        </div>
         <h3 class="cs-sub">Qualitative</h3>
         <ul>
 <li>The team adopted shared design principles that resolved debates and sped up decisions</li>
@@ -202,8 +219,8 @@
   </div>
 </footer>
 
-<script src="art.js?v=20261214b" defer></script>
-<script src="build.js?v=20261214b" defer></script>
-<script src="cursor.js?v=20261214b" defer></script>
+<script src="art.js?v=20261214c" defer></script>
+<script src="build.js?v=20261214c" defer></script>
+<script src="cursor.js?v=20261214c" defer></script>
 </body>
 </html>

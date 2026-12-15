@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="site.css?v=20261214b">
+<link rel="stylesheet" href="site.css?v=20261214c">
 </head>
 <body>
 
@@ -83,7 +83,12 @@
       </div>
       <div class="body-text">
         <p>To connect Active Directory to JumpCloud, an admin first had to install software on their domain controllers. For larger organisations that was a wall. Many admins could not, or would not, touch those servers, especially when a reboot was involved, and especially where legacy systems and strict change management were the norm. The people who needed the integration most were often the ones who could not even try it.</p>
-        <p>Each fix exposed a different problem. Once admins could connect, they needed to choose which system was in charge of a user. Delegated authority was meant to keep both sides in sync in real time, but it did not, and setting it up took too many steps and configurations on servers and domain controllers. That led to configuration errors. We shortened the process, but not enough. The setup itself had to move.</p>
+        <details class="fold">
+          <summary><span>Why the setup had to move</span><span class="fold-t">1 min read</span></summary>
+          <div class="fold-body">
+            <p>Each fix exposed a different problem. Once admins could connect, they needed to choose which system was in charge of a user. Delegated authority was meant to keep both sides in sync in real time, but it did not, and setting it up took too many steps and configurations on servers and domain controllers. That led to configuration errors. We shortened the process, but not enough. The setup itself had to move.</p>
+          </div>
+        </details>
         <p>[Evidence, if you can share it: support tickets, error rates, setup time. Leave out anything you can't share.]</p>
       </div>
     </div>
@@ -135,8 +140,13 @@
       </div>
       <div class="body-text">
         <p>No single project here was large. Each started as a bounded enhancement and ended up exposing the next constraint. Staying with the feature meant I could design each round with the history of the last one in mind, instead of starting over every time.</p>
-        <p>One example: letting the connection work without installing on a domain controller removed the biggest wall, but in setups where Active Directory owned the passwords it only partly worked. That gap is what led to the delegation chapter. Seeing it coming was only possible because I had designed the first fix.</p>
-        <p>The move to cloud configuration was just as deliberate. Enterprise customers run offices around the world, and asking them to configure servers one site at a time does not scale. One place in the admin portal does.</p>
+        <details class="fold">
+          <summary><span>Two examples of the pattern</span><span class="fold-t">1 min read</span></summary>
+          <div class="fold-body">
+            <p>One example: letting the connection work without installing on a domain controller removed the biggest wall, but in setups where Active Directory owned the passwords it only partly worked. That gap is what led to the delegation chapter. Seeing it coming was only possible because I had designed the first fix.</p>
+            <p>The move to cloud configuration was just as deliberate. Enterprise customers run offices around the world, and asking them to configure servers one site at a time does not scale. One place in the admin portal does.</p>
+          </div>
+        </details>
       </div>
     </div>
   </section>
@@ -333,10 +343,10 @@
   </div>
 </footer>
 
-<script src="art.js?v=20261214b" defer></script>
-<script src="proto.js?v=20261214b" defer></script>
-<script src="build.js?v=20261214b" defer></script>
-<script src="authority.js?v=20261214b" defer></script>
-<script src="cursor.js?v=20261214b" defer></script>
+<script src="art.js?v=20261214c" defer></script>
+<script src="proto.js?v=20261214c" defer></script>
+<script src="build.js?v=20261214c" defer></script>
+<script src="authority.js?v=20261214c" defer></script>
+<script src="cursor.js?v=20261214c" defer></script>
 </body>
 </html>
