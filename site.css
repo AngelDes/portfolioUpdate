@@ -943,3 +943,6 @@ a.work-row:hover .acc-st, a.work-row:focus-visible .acc-st { color: var(--signal
 .contact .footer-col a, .contact .footer-col li { color: var(--ink); }
 .contact .footer-col a:hover { text-decoration-color: var(--ink); }
 .site-header { background: rgba(255, 253, 248, .88); }
+
+/* Resume download button (under the resume heading) */
+.r-dl { margin: 1.25rem 0 0; }
