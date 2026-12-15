@@ -991,3 +991,9 @@ a.work-row:hover .acc-st, a.work-row:focus-visible .acc-st { color: var(--signal
 .fold-body > * { margin: 0; }
 .fold-body { padding-top: .25rem; }
 .fold + p { margin-top: 1.25rem; }
+
+/* JumpCloud: short page chapters strip, full-version note */
+@media (min-width: 761px) { .flow--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.more { margin: 1.5rem 0 0; }
+.fullnote { margin: 1.25rem 0 0; font: 500 .8125rem/1.4 var(--font-mono); letter-spacing: .02em; color: var(--slate); }
+.fullnote a { color: var(--ink); }

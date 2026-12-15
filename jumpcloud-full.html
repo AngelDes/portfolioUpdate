@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Active Directory Integrations — Angel Arreguín (full case study)</title>
+  <meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232447D6'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='52' font-weight='700' fill='%23ECEEF4' text-anchor='middle'%3ELA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css?v=20261214c">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Angel Arreguín</a>
+    <nav aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#resume">Resume</a>
+      <a class="nav-cta" href="mailto:l.angelarreguinperez@gmail.com">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="wrap">
+      <a class="back" href="index.html#work">Back to work</a>
+      <h1 class="page-title">Active Directory Integrations</h1>
+      <p class="page-lede">A feature that started as one small enhancement and became four years of work: a new design system, new capabilities, and a new way of working with engineering.</p>
+      <dl class="tldr">
+      <div><dt>Problem</dt><dd>Connecting Active Directory meant installing software on domain controllers.</dd></div>
+      <div><dt>What I did</dt><dd>Four chapters in four years. The fourth, AI-assisted setup, is designed but not shipped.</dd></div>
+      <div><dt>Result</dt><dd>A third fewer setup steps (my estimate). Scaled from dozens of domains to hundreds.</dd></div>
+    </dl>
+    
+      <p class="fullnote">You are reading the full version. <a href="jumpcloud.html">Read the short version</a>.</p>
+      <ul class="meta-list">
+        <li>JumpCloud</li>
+        <li>Sr. Product Designer</li>
+        <li>2022 to present</li>
+        <li>About four years</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- How it ships -->
+  <section class="section section--tint" aria-labelledby="flow-h">
+    <div class="wrap">
+      <span class="tag" id="flow-h">How it ships</span>
+      <ol class="flow">
+        <li>Design<small>Figma</small></li>
+        <li>Build<small>Storybook, tokens</small></li>
+        <li>Share<small>a branch, not a file</small></li>
+        <li>Ship<small>engineering integrates, behind flags</small></li>
+        <li>Accept<small>I test before release</small></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Overview</h2>
+      </div>
+      <div class="body-text">
+        <h3 class="body-sub">Connecting two systems without losing control of either</h3>
+        <p>Active Directory Integrations is how IT admins connect Active Directory to JumpCloud for identity and access management. For each user, the admin chooses the source of truth: Active Directory, JumpCloud, or both.</p>
+        <p>The feature already existed when I joined. Over the next four years it kept coming back, each time with a bigger question than the last. I owned the design throughout, from the first small enhancement to the move to shared code ownership with frontend engineering.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">The problem</h2>
+      </div>
+      <div class="body-text">
+        <p>To connect Active Directory to JumpCloud, an admin first had to install software on their domain controllers. For larger organisations that was a wall. Many admins could not, or would not, touch those servers, especially when a reboot was involved, and especially where legacy systems and strict change management were the norm. The people who needed the integration most were often the ones who could not even try it.</p>
+        <p>Each fix exposed a different problem. Once admins could connect, they needed to choose which system was in charge of a user. Delegated authority was meant to keep both sides in sync in real time, but it did not, and setting it up took too many steps and configurations on servers and domain controllers. That led to configuration errors. We shortened the process, but not enough. The setup itself had to move.</p>
+        <p>[Evidence, if you can share it: support tickets, error rates, setup time. Leave out anything you can't share.]</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process: a real sequence, three chapters in time order -->
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Four chapters</h2>
+        <p class="section-lede">Each chapter answered the problem in front of us, and each answer showed the next one. The first three each moved the feature onto a newer design system. The fourth has concepts and designs ready, and has not shipped.</p>
+      </div>
+
+      <!-- Replace each .step-art contents with: <img src="assets/jc/step1.png" alt="..."> -->
+      <ol class="steps">
+        <li class="step">
+          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="0,0" data-seed="3"></div></div>
+          <span class="step-num">1</span>
+          <h3>2022: Getting connected</h3>
+          <p>It started as one small enhancement. I designed how an admin creates the connection for the many who could not install anything on their domain controllers. This work was built on the legacy design system.</p>
+        </li>
+        <li class="step">
+          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="1,1" data-seed="8"></div></div>
+          <span class="step-num">2</span>
+          <h3>2024 to 2025: Choosing who is in charge</h3>
+          <p>Admins could now pick Active Directory, JumpCloud, or both as the authority for their users. We moved to the Stratus design system to handle the complexity on both the server side and the platform side. Real-time sync and the number of setup steps were the weak points. It also opened the integration to larger organisations with strict password and change-management rules, where Active Directory has to stay the password authority, and users no longer had to change their password to start using JumpCloud. The page gained a status block at the top, more configurability, and automatic user updates when the configuration changes.</p>
+        </li>
+        <li class="step">
+          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="2,1" data-seed="13"></div></div>
+          <span class="step-num">3</span>
+          <h3>2026: Setup in the cloud</h3>
+          <p>Configuration moved off the servers and into the admin portal, with attribute mapping to control how user data lines up between the two systems. The feature moved to the Circuit design system, using AI tooling.</p>
+        </li>
+        <li class="step">
+          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="2,2" data-seed="19"></div></div>
+          <span class="step-num">4</span>
+          <h3>Next: AI-assisted setup</h3>
+          <p>Concepts and designs are done for AI-assisted configuration. It has not shipped, so I treat it as the next question and not as a result.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Why it kept coming back -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Why it kept coming back</h2>
+      </div>
+      <div class="body-text">
+        <p>No single project here was large. Each started as a bounded enhancement and ended up exposing the next constraint. Staying with the feature meant I could design each round with the history of the last one in mind, instead of starting over every time.</p>
+        <p>One example: letting the connection work without installing on a domain controller removed the biggest wall, but in setups where Active Directory owned the passwords it only partly worked. That gap is what led to the delegation chapter. Seeing it coming was only possible because I had designed the first fix.</p>
+        <p>The move to cloud configuration was just as deliberate. Enterprise customers run offices around the world, and asking them to configure servers one site at a time does not scale. One place in the admin portal does.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shared ownership and AI -->
+  <section id="shared-ownership" class="section section--tint">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">From handoff to shared ownership</h2>
+        <p class="section-lede">With the move to Circuit, the way we work changed as much as the interface. I also introduced Cursor and Storybook into the team's process.</p>
+      </div>
+      <div class="compare">
+        <div>
+          <h3>Handoff</h3>
+          <ul>
+            <li>Designs reached engineering as files and specs</li>
+            <li>Intent could get lost between the design and the build</li>
+            <li>I saw the result only once it was already built</li>
+          </ul>
+        </div>
+        <div class="with">
+          <h3>Shared ownership</h3>
+          <ul>
+            <li>I share my branch, and frontend integrates it into production code</li>
+            <li>Changes ship behind feature flags in staging</li>
+            <li>I run acceptance testing before release</li>
+            <li>I am the only designer working with four engineering teams, and an early adopter of the design system team's tooling</li>
+            <li>The result I approve is the one customers get</li>
+          </ul>
+        </div>
+      </div>
+      <ul class="expertise tool-line">
+        <li><span class="chip">Figma</span></li>
+        <li><span class="chip">Cursor</span></li>
+        <li><span class="chip">Claude Code</span></li>
+        <li><span class="chip">Storybook</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Prototype -->
+  <section class="section" id="prototype">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Try the latest prototype</h2>
+        <p class="section-lede">An interactive prototype of the cloud setup, built as a web component. It uses fictional data. It stays idle until you press Play, and you can pause it or go full screen at any time.</p>
+      </div>
+      <div class="proto" data-hash="f1432b43063ad1a80f0b8ad908b05099f622e4e294f3b86816ab313a37f0854a" data-src="prototype/frame.html">
+        <div class="proto-stage">
+          <div class="proto-cover">
+            <div class="proto-gate">
+              <svg class="proto-lock" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+              <p class="proto-title">Locked prototype</p>
+              <p class="proto-note">Enter the access word to start. Don't have it? <a href="#contact">Ask me and I'll send it.</a></p>
+              <form class="proto-form">
+                <label class="proto-sr" for="proto-pw">Access word</label>
+                <input id="proto-pw" type="password" autocomplete="off" placeholder="Access word">
+                <button class="btn-primary" type="submit">Play</button>
+              </form>
+              <p class="proto-msg" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+        <div class="proto-bar" hidden>
+          <button type="button" class="btn-secondary proto-toggle" aria-pressed="true">Pause</button>
+          <button type="button" class="btn-secondary proto-full">Full screen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected screens -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Selected screens</h2>
+        <p class="section-lede">Detailed screens are kept confidential. These are redrawn or simplified to show structure, and the data in them is fictional.</p>
+      </div>
+      <div class="screens">
+        <figure class="shot shot--wide">
+          <div class="swim panel" role="group" aria-label="Simplified original setup: ten steps across the admin portal and the domain controller">
+            <div class="swim-lanes" aria-hidden="true"><span>Admin portal</span><span>Domain controller</span></div>
+            <ol class="swim-list">
+          <li class="swim-step swim-step--dc" style="--c:1"><span class="swim-num">1</span><span class="swim-text">Prepare the account and group</span><span class="swim-lane">Domain controller</span></li>
+          <li class="swim-step swim-step--portal" style="--c:2"><span class="swim-num">2</span><span class="swim-text">Add the domain</span><span class="swim-lane">Admin portal</span></li>
+          <li class="swim-step swim-step--dc" style="--c:3"><span class="swim-num">3</span><span class="swim-text">Install the import agent</span><span class="swim-lane">Domain controller</span></li>
+          <li class="swim-step swim-step--dc" style="--c:4"><span class="swim-num">4</span><span class="swim-text">Reboot the server</span><span class="swim-lane">Domain controller</span></li>
+          <li class="swim-step swim-step--portal" style="--c:5"><span class="swim-num">5</span><span class="swim-text">Test the user import</span><span class="swim-lane">Admin portal</span></li>
+          <li class="swim-step swim-step--dc" style="--c:6"><span class="swim-num">6</span><span class="swim-text">Set up delegation</span><span class="swim-lane">Domain controller</span></li>
+          <li class="swim-step swim-step--portal" style="--c:7"><span class="swim-num">7</span><span class="swim-text">Copy the connect key</span><span class="swim-lane">Admin portal</span></li>
+          <li class="swim-step swim-step--dc" style="--c:8"><span class="swim-num">8</span><span class="swim-text">Install the sync agent</span><span class="swim-lane">Domain controller</span></li>
+          <li class="swim-step swim-step--dc" style="--c:9"><span class="swim-num">9</span><span class="swim-text">Reboot the server</span><span class="swim-lane">Domain controller</span></li>
+          <li class="swim-step swim-step--portal" style="--c:10"><span class="swim-num">10</span><span class="swim-text">Test the user sync</span><span class="swim-lane">Admin portal</span></li>
+            </ol>
+          </div>
+          <figcaption>Fig 1. The original setup, simplified. Every connection meant hopping between the admin portal and the server, with two installs and two reboots.</figcaption>
+        </figure>
+        <figure class="shot shot--wide">
+          <div class="frame panel authority">
+            <div class="auth-bar"><span>New integration</span><span class="auth-step">Step 1 of 3 · Choose</span></div>
+            <fieldset class="auth-pick">
+              <legend>Who is in charge of your users?</legend>
+              <p class="auth-hint">Pick where users and passwords are managed. You can change this later.</p>
+              <label class="opt"><input type="radio" name="auth" value="cloud" checked><b>The cloud directory leads</b><span>Managed in the cloud and synced out to Active Directory.</span><i class="dir">cloud → AD</i></label>
+              <label class="opt"><input type="radio" name="auth" value="ad"><b>Active Directory leads</b><span>Managed in Active Directory and synced to the cloud.</span><i class="dir">AD → cloud</i></label>
+              <label class="opt"><input type="radio" name="auth" value="both"><b>Either one, or both</b><span>Two-way sync, so changes can start on either side.</span><i class="dir">cloud ⇄ AD</i></label>
+            </fieldset>
+            <p class="auth-out" id="auth-out" aria-live="polite"></p>
+          </div>
+          <figcaption>Fig 2. Choosing the authority, redrawn and playable. One decision at the start sets how the rest of the setup works. Fictional data.</figcaption>
+        </figure>
+        <figure class="shot shot--wide">
+          <img src="assets/jc/mapping-rough.png" width="1199" height="760" loading="lazy" alt="Attribute mappings screen listing required and optional user attributes matched between the cloud directory and Active Directory">
+          <figcaption>Fig 3. Attribute mapping in the cloud setup, from the prototype. Fictional data.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcome -->
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Outcome</h2>
+      </div>
+      <div class="body-text">
+        <p>The work is still going. Admins can create the connection without installing on their domain controllers, and can choose the authority for their users. The cloud setup and attribute mapping on Circuit are the current chapter, and AI-assisted setup is next.</p>
+        <p>Customers set the integration up once and then monitor it, so the measure that matters is how easy and how large that setup is, not how many integrations they add. Setup is shorter, and the longest steps were the ones cut most. Customers can now set it up without an expert, and escalations about setup went from constant to rare. Some customers now run hundreds of domains across many servers and thousands of users, and rough testing reached around 100,000 users.</p>
+        <p>Usage of the admin page, over a recent 30-day window: about 1,600 accounts opened it, roughly one in eight of all accounts. That counts page use, not value delivered, so I read it as proof the feature reaches real admins, not as a success rate.</p>
+      </div>
+      <div class="metrics">
+        <div class="metric">
+          <span class="metric-value">A third fewer</span>
+          <span class="metric-label">setup steps (my estimate), with the longest steps cut most</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">20 to hundreds</span>
+          <span class="metric-label">domains per customer, from a few dozen to hundreds in use today</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">100,000 users</span>
+          <span class="metric-label">reached in rough testing</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">About 1,600 accounts</span>
+          <span class="metric-label">opened the admin page in a recent 30 days</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">About 13%</span>
+          <span class="metric-label">of all accounts, in that same window</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Takeaways -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Takeaways</h2>
+      </div>
+      <div class="takeaways">
+        <div>
+          <h3>Stay with the hard problem</h3>
+          <p>A feature this complex is rarely solved in one project, and the design improves when the same person carries it from round to round.</p>
+        </div>
+        <div>
+          <h3>Share the branch, not only the file</h3>
+          <p>Working in the same code as engineering, with feature flags and acceptance testing, closes the gap that handoff leaves open.</p>
+        </div>
+        <div>
+          <h3>Bring tools in by using them</h3>
+          <p>Cursor and Storybook spread through the team because they were already part of how the work shipped.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Contact band -->
+<section id="contact" class="band-dark contact">
+  <div class="wrap">
+    <h2 class="contact-headline">Let's <em class="shine">connect</em></h2>
+    <p class="contact-sub">Ambiguous problem, tight timeline, or just want to talk shop. I'm around.</p>
+    <a class="btn-contact" href="mailto:l.angelarreguinperez@gmail.com">Contact me</a>
+  </div>
+</section>
+
+<footer class="site-footer band-dark">
+  <div class="wrap">
+    <div id="build"></div>
+    <p class="copy">© 2026 Angel Arreguín</p>
+  </div>
+</footer>
+
+<script src="art.js?v=20261214c" defer></script>
+<script src="proto.js?v=20261214c" defer></script>
+<script src="build.js?v=20261214c" defer></script>
+<script src="authority.js?v=20261214c" defer></script>
+<script src="cursor.js?v=20261214c" defer></script>
+</body>
+</html>

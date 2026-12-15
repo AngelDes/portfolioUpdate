@@ -75,79 +75,44 @@
     </div>
   </section>
 
-  <!-- Problem -->
+  <!-- My contribution -->
   <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">My contribution</h2>
+      </div>
+      <div class="body-text">
+        <p>I am the lead and only designer on this area, working with four engineering teams. I designed the Active Directory integration from the first enhancement through the move to cloud configuration, and brought Cursor and Storybook into the team's process.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section section--tint">
     <div class="wrap">
       <div class="section-head">
         <h2 class="section-title">The problem</h2>
       </div>
       <div class="body-text">
         <p>To connect Active Directory to JumpCloud, an admin first had to install software on their domain controllers. For larger organisations that was a wall. Many admins could not, or would not, touch those servers, especially when a reboot was involved, and especially where legacy systems and strict change management were the norm. The people who needed the integration most were often the ones who could not even try it.</p>
-        <details class="fold">
-          <summary><span>Why the setup had to move</span><span class="fold-t">1 min read</span></summary>
-          <div class="fold-body">
-            <p>Each fix exposed a different problem. Once admins could connect, they needed to choose which system was in charge of a user. Delegated authority was meant to keep both sides in sync in real time, but it did not, and setting it up took too many steps and configurations on servers and domain controllers. That led to configuration errors. We shortened the process, but not enough. The setup itself had to move.</p>
-          </div>
-        </details>
-        <p>[Evidence, if you can share it: support tickets, error rates, setup time. Leave out anything you can't share.]</p>
       </div>
     </div>
   </section>
 
-  <!-- Process: a real sequence, three chapters in time order -->
-  <section class="section section--tint">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">Four chapters</h2>
-        <p class="section-lede">Each chapter answered the problem in front of us, and each answer showed the next one. The first three each moved the feature onto a newer design system. The fourth has concepts and designs ready, and has not shipped.</p>
-      </div>
-
-      <!-- Replace each .step-art contents with: <img src="assets/jc/step1.png" alt="..."> -->
-      <ol class="steps">
-        <li class="step">
-          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="0,0" data-seed="3"></div></div>
-          <span class="step-num">1</span>
-          <h3>2022: Getting connected</h3>
-          <p>It started as one small enhancement. I designed how an admin creates the connection for the many who could not install anything on their domain controllers. This work was built on the legacy design system.</p>
-        </li>
-        <li class="step">
-          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="1,1" data-seed="8"></div></div>
-          <span class="step-num">2</span>
-          <h3>2024 to 2025: Choosing who is in charge</h3>
-          <p>Admins could now pick Active Directory, JumpCloud, or both as the authority for their users. We moved to the Stratus design system to handle the complexity on both the server side and the platform side. Real-time sync and the number of setup steps were the weak points. It also opened the integration to larger organisations with strict password and change-management rules, where Active Directory has to stay the password authority, and users no longer had to change their password to start using JumpCloud. The page gained a status block at the top, more configurability, and automatic user updates when the configuration changes.</p>
-        </li>
-        <li class="step">
-          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="2,1" data-seed="13"></div></div>
-          <span class="step-num">3</span>
-          <h3>2026: Setup in the cloud</h3>
-          <p>Configuration moved off the servers and into the admin portal, with attribute mapping to control how user data lines up between the two systems. The feature moved to the Circuit design system, using AI tooling.</p>
-        </li>
-        <li class="step">
-          <div class="step-art panel"><div class="art" data-cols="3" data-rows="3" data-hit="2,2" data-seed="19"></div></div>
-          <span class="step-num">4</span>
-          <h3>Next: AI-assisted setup</h3>
-          <p>Concepts and designs are done for AI-assisted configuration. It has not shipped, so I treat it as the next question and not as a result.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- Why it kept coming back -->
+  <!-- Four chapters, in short. The long version lives on jumpcloud-full.html -->
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="section-title">Why it kept coming back</h2>
+        <h2 class="section-title">Four chapters, in short</h2>
+        <p class="section-lede">Each chapter answered the problem in front of us, and each answer showed the next one.</p>
       </div>
-      <div class="body-text">
-        <p>No single project here was large. Each started as a bounded enhancement and ended up exposing the next constraint. Staying with the feature meant I could design each round with the history of the last one in mind, instead of starting over every time.</p>
-        <details class="fold">
-          <summary><span>Two examples of the pattern</span><span class="fold-t">1 min read</span></summary>
-          <div class="fold-body">
-            <p>One example: letting the connection work without installing on a domain controller removed the biggest wall, but in setups where Active Directory owned the passwords it only partly worked. That gap is what led to the delegation chapter. Seeing it coming was only possible because I had designed the first fix.</p>
-            <p>The move to cloud configuration was just as deliberate. Enterprise customers run offices around the world, and asking them to configure servers one site at a time does not scale. One place in the admin portal does.</p>
-          </div>
-        </details>
-      </div>
+      <ol class="flow flow--4">
+        <li>2022: Getting connected<small>Connect without installing on a domain controller</small></li>
+        <li>2024 to 2025: Choosing who is in charge<small>Active Directory, JumpCloud or both, on Stratus</small></li>
+        <li>2026: Setup in the cloud<small>Configuration moved into the admin portal, on Circuit</small></li>
+        <li>Next: AI-assisted setup<small>Designed, not shipped</small></li>
+      </ol>
+      <p class="more"><a class="link" href="jumpcloud-full.html">Read the full case study</a></p>
     </div>
   </section>
 
@@ -184,85 +149,6 @@
         <li><span class="chip">Claude Code</span></li>
         <li><span class="chip">Storybook</span></li>
       </ul>
-    </div>
-  </section>
-
-  <!-- Prototype -->
-  <section class="section" id="prototype">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">Try the latest prototype</h2>
-        <p class="section-lede">An interactive prototype of the cloud setup, built as a web component. It uses fictional data. It stays idle until you press Play, and you can pause it or go full screen at any time.</p>
-      </div>
-      <div class="proto" data-hash="f1432b43063ad1a80f0b8ad908b05099f622e4e294f3b86816ab313a37f0854a" data-src="prototype/frame.html">
-        <div class="proto-stage">
-          <div class="proto-cover">
-            <div class="proto-gate">
-              <svg class="proto-lock" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
-              <p class="proto-title">Locked prototype</p>
-              <p class="proto-note">Enter the access word to start. Don't have it? <a href="#contact">Ask me and I'll send it.</a></p>
-              <form class="proto-form">
-                <label class="proto-sr" for="proto-pw">Access word</label>
-                <input id="proto-pw" type="password" autocomplete="off" placeholder="Access word">
-                <button class="btn-primary" type="submit">Play</button>
-              </form>
-              <p class="proto-msg" role="status" aria-live="polite"></p>
-            </div>
-          </div>
-        </div>
-        <div class="proto-bar" hidden>
-          <button type="button" class="btn-secondary proto-toggle" aria-pressed="true">Pause</button>
-          <button type="button" class="btn-secondary proto-full">Full screen</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Selected screens -->
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">Selected screens</h2>
-        <p class="section-lede">Detailed screens are kept confidential. These are redrawn or simplified to show structure, and the data in them is fictional.</p>
-      </div>
-      <div class="screens">
-        <figure class="shot shot--wide">
-          <div class="swim panel" role="group" aria-label="Simplified original setup: ten steps across the admin portal and the domain controller">
-            <div class="swim-lanes" aria-hidden="true"><span>Admin portal</span><span>Domain controller</span></div>
-            <ol class="swim-list">
-          <li class="swim-step swim-step--dc" style="--c:1"><span class="swim-num">1</span><span class="swim-text">Prepare the account and group</span><span class="swim-lane">Domain controller</span></li>
-          <li class="swim-step swim-step--portal" style="--c:2"><span class="swim-num">2</span><span class="swim-text">Add the domain</span><span class="swim-lane">Admin portal</span></li>
-          <li class="swim-step swim-step--dc" style="--c:3"><span class="swim-num">3</span><span class="swim-text">Install the import agent</span><span class="swim-lane">Domain controller</span></li>
-          <li class="swim-step swim-step--dc" style="--c:4"><span class="swim-num">4</span><span class="swim-text">Reboot the server</span><span class="swim-lane">Domain controller</span></li>
-          <li class="swim-step swim-step--portal" style="--c:5"><span class="swim-num">5</span><span class="swim-text">Test the user import</span><span class="swim-lane">Admin portal</span></li>
-          <li class="swim-step swim-step--dc" style="--c:6"><span class="swim-num">6</span><span class="swim-text">Set up delegation</span><span class="swim-lane">Domain controller</span></li>
-          <li class="swim-step swim-step--portal" style="--c:7"><span class="swim-num">7</span><span class="swim-text">Copy the connect key</span><span class="swim-lane">Admin portal</span></li>
-          <li class="swim-step swim-step--dc" style="--c:8"><span class="swim-num">8</span><span class="swim-text">Install the sync agent</span><span class="swim-lane">Domain controller</span></li>
-          <li class="swim-step swim-step--dc" style="--c:9"><span class="swim-num">9</span><span class="swim-text">Reboot the server</span><span class="swim-lane">Domain controller</span></li>
-          <li class="swim-step swim-step--portal" style="--c:10"><span class="swim-num">10</span><span class="swim-text">Test the user sync</span><span class="swim-lane">Admin portal</span></li>
-            </ol>
-          </div>
-          <figcaption>Fig 1. The original setup, simplified. Every connection meant hopping between the admin portal and the server, with two installs and two reboots.</figcaption>
-        </figure>
-        <figure class="shot shot--wide">
-          <div class="frame panel authority">
-            <div class="auth-bar"><span>New integration</span><span class="auth-step">Step 1 of 3 · Choose</span></div>
-            <fieldset class="auth-pick">
-              <legend>Who is in charge of your users?</legend>
-              <p class="auth-hint">Pick where users and passwords are managed. You can change this later.</p>
-              <label class="opt"><input type="radio" name="auth" value="cloud" checked><b>The cloud directory leads</b><span>Managed in the cloud and synced out to Active Directory.</span><i class="dir">cloud → AD</i></label>
-              <label class="opt"><input type="radio" name="auth" value="ad"><b>Active Directory leads</b><span>Managed in Active Directory and synced to the cloud.</span><i class="dir">AD → cloud</i></label>
-              <label class="opt"><input type="radio" name="auth" value="both"><b>Either one, or both</b><span>Two-way sync, so changes can start on either side.</span><i class="dir">cloud ⇄ AD</i></label>
-            </fieldset>
-            <p class="auth-out" id="auth-out" aria-live="polite"></p>
-          </div>
-          <figcaption>Fig 2. Choosing the authority, redrawn and playable. One decision at the start sets how the rest of the setup works. Fictional data.</figcaption>
-        </figure>
-        <figure class="shot shot--wide">
-          <img src="assets/jc/mapping-rough.png" width="1199" height="760" loading="lazy" alt="Attribute mappings screen listing required and optional user attributes matched between the cloud directory and Active Directory">
-          <figcaption>Fig 3. Attribute mapping in the cloud setup, from the prototype. Fictional data.</figcaption>
-        </figure>
-      </div>
     </div>
   </section>
 
@@ -325,6 +211,18 @@
     </div>
   </section>
 
+  <!-- Deep version -->
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Deep review</span>
+        <h2 class="section-title">Want the <em class="accent">full</em> story?</h2>
+        <p class="section-lede">Four chapters in detail, the selected screens and the locked prototype.</p>
+      </div>
+      <p><a class="btn-primary" href="jumpcloud-full.html">Read the full case study</a></p>
+    </div>
+  </section>
+
 </main>
 
 <!-- Contact band -->
@@ -344,9 +242,7 @@
 </footer>
 
 <script src="art.js?v=20261214c" defer></script>
-<script src="proto.js?v=20261214c" defer></script>
 <script src="build.js?v=20261214c" defer></script>
-<script src="authority.js?v=20261214c" defer></script>
 <script src="cursor.js?v=20261214c" defer></script>
 </body>
 </html>
