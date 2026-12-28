@@ -11,7 +11,7 @@ Goal: a portfolio that sells. Minimal, modern, with personality. Written for hir
 - `lynit.html`, `polistat.html`, `conocimiento230.html`, `mapeodecisiones.html`, `befective.html`, `banortetrading.html`, `design-systems.html`: case studies.
 - `site.css`: the single stylesheet for every page. This is the source of truth.
 - `art.js`: builds the generated outlined-shape art (SVG) inside every `.art` element.
-- `style.css`: legacy, no page links to it. Do not use. Safe to delete once the user agrees.
+- `style.css`: removed (was unused legacy).
 - `assets/{project}/x.png`: where real images go (`assets/jc`, `assets/polistat`, `assets/befective`, ...). `assets/if` has an unknown purpose; ask before touching it.
 
 ## How to work with the user
