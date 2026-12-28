@@ -5,12 +5,12 @@
   var mount = document.getElementById('build');
   if (!mount) return;
   var ROWS = [
+    ['2026-12-27', 'JumpCloud: short case study, full version on its own page'],
     ['2026-12-14', 'Proof strip, results charts and folded long sections'],
     ['2026-12-14', 'Resume PDF download; hero dots react to the cursor'],
     ['2026-12-14', 'New palette: brighter paper, mint and signal orange'],
     ['2026-12-14', 'Selected work: "Two problems, solved in production"'],
     ['2026-12-12', 'Hero: "Enterprise design thinking that ships code"'],
-    ['2026-12-12', 'Work rows show access status on hover; new 403 page'],
   ];
   var TOKENS = ['--chalk', '--chalk-deep', '--ink', '--mint', '--signal', '--cobalt', '--slate'];
 
