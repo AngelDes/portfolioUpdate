@@ -613,9 +613,6 @@ a.chip:hover { border-color: var(--ink); }
 }
 
 /* Resume: detail row under the current role; contact location line */
-.nice-table .row-detail td { padding-top: 0; padding-bottom: 1.1rem; }
-.nice-table .row-detail ul { margin: 0; padding-left: 1.1rem; color: var(--slate); font-size: .875rem; line-height: 1.5; }
-.nice-table .row-detail li + li { margin-top: .2rem; }
 .contact-loc { margin: 0 0 1.5rem; color: rgba(247, 248, 255, .7); font-size: .875rem; }
 
 
@@ -986,26 +983,21 @@ a.work-row:hover .acc-st, a.work-row:focus-visible .acc-st { color: var(--signal
 .fullnote { margin: 1.25rem 0 0; font: 500 .8125rem/1.4 var(--font-mono); letter-spacing: .02em; color: var(--slate); }
 .fullnote a { color: var(--ink); }
 
-/* Experience table: narrow company column, bullets under the role, dates on the baseline */
+/* Experience table: company | role | highlights | dates, all on one baseline */
 .nice-table--exp { table-layout: fixed; }
-.nice-table--exp th:nth-child(1) { width: 28%; }
-.nice-table--exp th:nth-child(2) { width: 52%; }
-.nice-table--exp th:nth-child(3) { width: 20%; text-align: right; }
+.nice-table--exp th:nth-child(1) { width: 24%; }
+.nice-table--exp th:nth-child(2) { width: 24%; }
+.nice-table--exp th:nth-child(3) { width: 38%; }
+.nice-table--exp th:nth-child(4) { width: 14%; text-align: right; }
 .nice-table--exp td { vertical-align: baseline; padding-top: 1.1rem; padding-bottom: 1.1rem; }
+.nice-table--exp td.cell-hl { color: var(--slate); font-size: .875rem; line-height: 1.5; }
 .nice-table--exp td.cell-date { text-align: right; padding-right: 0; }
-.nice-table--exp tr.has-detail td { border-bottom: 0; padding-bottom: .6rem; }
-.nice-table--exp .row-detail td { padding-top: 0; padding-bottom: 1.25rem; vertical-align: top; }
-.nice-table--exp .row-detail ul { padding-left: 1.1rem; }
 @media (max-width: 640px) {
   .nice-table--exp { min-width: 0; }
   .nice-table--exp thead { display: none; }
   .nice-table--exp, .nice-table--exp tbody, .nice-table--exp tr, .nice-table--exp td { display: block; width: auto; }
   .nice-table--exp td { padding: 0; border: 0; }
-  .nice-table--exp tr.has-detail td { padding: 0; }
   .nice-table--exp tr { padding: 1rem 0; border-bottom: 1px solid var(--line); }
-  .nice-table--exp tr.has-detail { border-bottom: 0; padding-bottom: .5rem; }
+  .nice-table--exp td.cell-hl { margin-top: .5rem; }
   .nice-table--exp td.cell-date { text-align: left; margin-top: .25rem; }
-  .nice-table--exp .row-detail { padding: 0 0 1.25rem; }
-  .nice-table--exp .row-detail td:first-child { display: none; }
-  .nice-table--exp tr + tr.row-detail { border-top: 0; }
 }
