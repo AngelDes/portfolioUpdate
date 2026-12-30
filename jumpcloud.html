@@ -152,6 +152,37 @@
     </div>
   </section>
 
+  <!-- Prototype -->
+  <section class="section" id="prototype">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Try the latest prototype</h2>
+        <p class="section-lede">An interactive prototype of the cloud setup, built as a web component. It uses fictional data. It stays idle until you press Play, and you can pause it or go full screen at any time.</p>
+      </div>
+      <div class="proto" data-hash="f1432b43063ad1a80f0b8ad908b05099f622e4e294f3b86816ab313a37f0854a" data-src="prototype/frame.html">
+        <div class="proto-stage">
+          <div class="proto-cover">
+            <div class="proto-gate">
+              <svg class="proto-lock" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+              <p class="proto-title">Locked prototype</p>
+              <p class="proto-note">Enter the access word to start. Don't have it? <a href="#contact">Ask me and I'll send it.</a></p>
+              <form class="proto-form">
+                <label class="proto-sr" for="proto-pw">Access word</label>
+                <input id="proto-pw" type="password" autocomplete="off" placeholder="Access word">
+                <button class="btn-primary" type="submit">Play</button>
+              </form>
+              <p class="proto-msg" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+        <div class="proto-bar" hidden>
+          <button type="button" class="btn-secondary proto-toggle" aria-pressed="true">Pause</button>
+          <button type="button" class="btn-secondary proto-full">Full screen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Outcome -->
   <section class="section section--tint">
     <div class="wrap">
@@ -238,6 +269,7 @@
 </footer>
 
 <script src="art.js?v=20261214c" defer></script>
+<script src="proto.js?v=20261214c" defer></script>
 <script src="build.js?v=20261214c" defer></script>
 <script src="cursor.js?v=20261214c" defer></script>
 </body>
